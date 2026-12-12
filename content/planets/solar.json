@@ -6,7 +6,7 @@
   "sectorSize": 0,
   "bloom": true,
   "accessible": false,
-  "visible" true,
+  "visible": true,
   "hasAtmosphere": false,
   "updateLighting": false,
   "lightColor": "b9dfffff",
