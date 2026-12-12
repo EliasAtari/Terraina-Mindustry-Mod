@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "name": "Radión",
+  "description": "Gas toxico e inerte si no tienes los materiales necesarios, dificil de procesar",
+  "color": "D94A70",
+  "radioactivity": 0.5,
+  "hardness": 0
+}
