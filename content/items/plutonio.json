@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "name": "Plutonio",
+  "description": "Material radioactivo y capaz de ser creado, usado en estructuras avanzadas y como combustible nuclear",
+  "color": "168C78",
+  "radioactivity": 1,
+  "hardness": 4
+}
