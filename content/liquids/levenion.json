@@ -1,6 +1,6 @@
 {
   "name": "Levenion",
-  "description": "",
+  "description": "Gas corrosivo y toxico por suerte solo te salvas de una de las dos, ya no quedan vidas biologicas en este lugar, usado en armamento y procesamiento avanzado",
   "color": "D94A70",
   "gas": true,
   "viscosity": 0.5,
