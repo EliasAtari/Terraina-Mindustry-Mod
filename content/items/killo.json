@@ -1,13 +1,8 @@
-
 {
-  "type": "material",
+  "type": "item",
   "name": "Killo",
-  "description": "Mineral gris plateado de alta dureza y elevada radiactividad. Presenta una reacción especial al estar junto al Uranio.",
+  "description": "Material altamente radioactivo, ten cuidado si lo usas junto al Uranio.",
   "color": "AEB8C0",
-  "explosiveness": 0,
-  "flammability": 0,
   "radioactivity": 1.5,
-  "hardness": 4,
-  "cost": 1.5,
-  "alwaysUnlocked": false
+  "hardness": 4
 }
