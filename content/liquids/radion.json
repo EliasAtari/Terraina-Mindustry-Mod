@@ -1,0 +1,8 @@
+{
+  "name": "Radión",
+  "description": "Gas toxico e inerte si no tienes los materiales necesarios, dificil de procesar",
+  "color": "D94A70",
+  "gas": true,
+  "viscosity": 0.5,
+  "temperature": 0.5
+}
