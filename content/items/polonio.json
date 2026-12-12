@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "name": "Polonio",
+  "description": "Altamente radioactivo, ten cuidado al procesarlo y extraerlo puede dañar tus instalaciones, utilizado en armamento perforante",
+  "color": "454545",
+  "radioactivity": 2,
+  "hardness": 4
+}
