@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "name": "Uranio",
+  "description": "Radioactivo y utilizado en artilleria de alto alcance, no lo juntes con el Killo",
+  "color": "174D27",
+  "radioactivity": 0.1,
+  "hardness" 3
+}
+  
