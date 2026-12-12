@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "name": "Torón",
+  "description": "Material basico radioactivo, utilizado en estructuras robustas y aleaciones",
+  "color": "D52B91",
+  "radioactivity": 0.1,
+  "hardness": 1,
+  "explosiveness": 0.5
+}
+  
