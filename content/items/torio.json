@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "name": "Torio",
+  "description": "Material radioactivo, usado en maquinas y armamento pesado, necesita procesamiento para aprovechar su energía",
+  "color": "D85A9B",
+  "radioactivity": 0.05,
+  "hardness" 2
+}
+  
