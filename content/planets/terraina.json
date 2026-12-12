@@ -5,6 +5,10 @@
   "radius": 2,
   "sectorSize": 1,
   "hasAtmosphere": true,
+  "mesh": {
+    "type": "HexMesh",
+    "divisions": 6
+  }
   "atmosphereColor": "80f5ffff",
   "iconColor": "80f5ff",
   "accessible": true,
