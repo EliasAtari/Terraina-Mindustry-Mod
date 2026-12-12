@@ -9,7 +9,7 @@
   "iconColor": "80f5ff",
   "mesh": {
     "type": "HexMesh",
-    "divisions" 6
+    "divisions": 6
   }
   "accessible": true,
   "alwaysUnlocked": true,
