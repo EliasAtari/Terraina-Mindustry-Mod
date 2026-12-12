@@ -1,0 +1,16 @@
+{
+  "name": "terraina",
+  "description": "Planeta principal de tu campaña y bajo el control de la facción Clarox",
+  "parent": "solar",
+  "radius": 2,
+  "sectorSize" 1,
+  "hasAtmosphere" true,
+  "atmosphereColor": "80f5ffff",
+  "iconColor": "80f5ff",
+  "accessible": true,
+  "alwaysUnlocked": true,
+  "orbitRadius": 13,
+  "orbitTime": 60,
+  "rotateTime": 24,
+  "startSector": 0
+}
