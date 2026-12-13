@@ -1,0 +1,26 @@
+
+{
+  "type": "GenericCrafter",
+  "name": "Compresor",
+  "description": "Comprime carbón para producir grafito utilizando energía eolica.",
+  "size": 2,
+  "health": 180,
+  "category": "crafting",
+  "hasItems": true,
+  "hasPower": false,
+  "itemCapacity": 10,
+  "craftTime": 60,
+  "consumes": {
+    "items": [
+      "coal/2"
+    ]
+  },
+  "outputItem": {
+    "item": "graphite",
+    "amount": 2
+  },
+  "requirements": [
+    "copper/40",
+    "lead/30"
+  ]
+}
