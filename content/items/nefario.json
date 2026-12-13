@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "name": "Nefario",
+  "description": "Metal alcalino e inerte, usado en municion guiada y electronica básica",
+  "color": "F5F0E8",
+  "hardness": 2,
+  "charge": 1,
+  "flammability": 0.5
+}
