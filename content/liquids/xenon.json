@@ -1,0 +1,8 @@
+{
+  "name": "Xenón",
+  "color": "BFC5CA",
+  "description": "Utilizado para torretas reparadoras y activa rápidamente la oxidación",
+  "gas": true,
+  "viscosity": 0.5,
+  "temperature": 0.5
+}
