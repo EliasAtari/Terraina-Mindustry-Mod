@@ -1,0 +1,24 @@
+
+{
+  "type": "GenericCrafter",
+  "name": "Planta de Electrolisis",
+  "description": "Separa líquidos con energía para producir gases.",
+  "size": 3,
+  "health": 300,
+  "category": "crafting",
+  "hasItems": false,
+  "hasLiquids": true,
+  "hasPower": true,
+  "liquidCapacity": 60,
+  "liquidOutputDirections": [-1, -1],
+  "dumpExtraLiquid": true,
+  "craftTime": 60,
+  "consumes": {
+    "power": 2
+  },
+  "requirements": [
+    "copper/100",
+    "lead/80",
+    "silicon/40"
+  ]
+}
