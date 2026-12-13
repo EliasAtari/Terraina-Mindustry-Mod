@@ -1,0 +1,8 @@
+{
+  "name": "Oxigeno",
+  "color": "E32636",
+  "description": "Utilizado en oxidacion, que no se te escape un poco a la atmósfera puede dañar a tus unidades e instalaciones",
+  "gas": true,
+  "viscosity": 0.5,
+  "temperature": 0.5
+}
