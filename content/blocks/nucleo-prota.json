@@ -1,6 +1,6 @@
 {
   "type": "CoreBlock",
-  "name": "Nucleo-Prota",
+  "name": "Nucleo Prota",
   "description": "Nucleo inicial, contiene la unidad Mard a su disposición",
   "size": 3,
   "health": 2500,
