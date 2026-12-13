@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "name": "Yectrón"
+  "description": "Altamente electrico, utilizado en instalaciones avanzadas y electrónica de calidad",
+  "color": "F0A52B",
+  "hardness": 4,
+  "charge": 2
+}
