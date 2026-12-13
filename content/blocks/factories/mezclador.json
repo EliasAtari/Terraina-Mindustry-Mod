@@ -1,0 +1,23 @@
+
+{
+  "type": "GenericCrafter",
+  "name": "Mezclador",
+  "description": "Mezcla agua con Nario, Nefario o ambos para producir agua salada.",
+  "size": 2,
+  "health": 200,
+  "category": "crafting",
+  "hasItems": true,
+  "hasLiquids": true,
+  "hasPower": true,
+  "itemCapacity": 20,
+  "liquidCapacity": 60,
+  "craftTime": 60,
+  "consumes": {
+    "power": 0.16666667
+  },
+  "requirements": [
+    "copper/70",
+    "lead/50",
+    "graphite/30"
+  ]
+}
