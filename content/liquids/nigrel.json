@@ -1,0 +1,8 @@
+{
+  "name": "nigrel",
+  "color": "858585",
+  "description": "Liquido que destruye cualquier metal a su paso, causa estragos en las instalaciones si no se usa correctamente",
+  "gas": false,
+  "viscosity": 0.8,
+  "temperature": 0.5
+}
