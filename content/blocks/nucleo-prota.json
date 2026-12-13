@@ -1,0 +1,17 @@
+{
+  "type": "CoreBlock",
+  "name": "Nucleo-Prota",
+  "description": "Nucleo inicial, contiene la unidad Mard a su disposición",
+  "size": 3,
+  "health": 2500,
+  "itemCapacity": 3000,
+  "unitType": "alpha",
+  "unitCapModifier": 5,
+  "isFirstTier": true,
+  "alwaysUnlocked": true,
+  "category": "effect",
+  "requirements": [
+    "copper/1500",
+    "lead/1000"
+  ]
+}
