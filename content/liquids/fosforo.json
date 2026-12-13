@@ -1,0 +1,8 @@
+{
+  "name": "Fósforo",
+  "color": "E8B77B",
+  "description": "Fertilizante experto, puede causar estragos si se suelta al aire",
+  "gas": true,
+  "viscosity": 0.5,
+  "temperature": 0.5
+}
