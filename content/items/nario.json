@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "name": "Nario",
+  "description": "Material basico y alcalino de Terraina altamente electrico si es procesado",
+  "color": "E8E1D5",
+  "hardness": 1,
+  "charge": 0.5,
+  "explosiveness": 1.5,
+  "flammability": 1.5
+}
