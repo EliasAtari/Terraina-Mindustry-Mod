@@ -1,0 +1,30 @@
+
+{
+  "type": "ConsumeGenerator",
+  "name": "Turbina de Combustion",
+  "description": "Convierte agua en vapor mediante la quema de carbón para obtener energía mediante una turbina",
+  "size": 2,
+  "health": 250,
+  "category": "power",
+  "hasItems": true,
+  "hasLiquids": true,
+  "outputsPower": true,
+  "itemCapacity": 10,
+  "liquidCapacity": 30,
+  "powerProduction": 1.66666667,
+  "itemDuration": 60,
+  "consumes": {
+    "items": [
+      "coal/2"
+    ],
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.08333333
+    }
+  },
+  "requirements": [
+    "copper/80",
+    "lead/60",
+    "graphite/30"
+  ]
+}
