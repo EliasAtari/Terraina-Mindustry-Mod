@@ -1,0 +1,8 @@
+{
+  "name": "Neon",
+  "color": "91B7D0",
+  "description": "Utilizado en pantallas logicas y combustible nuclear",
+  "gas": true,
+  "viscosity": 0.5,
+  "temperature": 0.5
+}
