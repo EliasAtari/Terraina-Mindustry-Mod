@@ -1,0 +1,11 @@
+
+{
+  "name": "Costas de Coke",
+  "description": "Un buen lugar para empezar, recursos basicos y una costa para contemplarla, investiga las torretas mas basicas para defenderte",
+  "details": "Antiguamente estaba bajo la facción de Coke, nadie sabe si todavía esta en este planeta.",
+  "planet": "terraina",
+  "sector": 0,
+  "difficulty": 1,
+  "captureWave": 0,
+  "requireUnlock": false
+}
