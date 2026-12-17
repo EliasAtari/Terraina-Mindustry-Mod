@@ -1,0 +1,10 @@
+
+{
+  "type": "OreBlock",
+  "name": "Mena de Nario",
+  "itemDrop": "nario",
+  "oreDefault": true,
+  "oreThreshold": 0.82,
+  "oreScale": 23,
+  "variants": 3
+}
